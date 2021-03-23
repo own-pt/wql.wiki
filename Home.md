@@ -1,0 +1,1 @@
+This repository creates a package that implements the parsing of WQL (WeSearch Query Language, described [here](https://alt.qcri.org/semeval2015/task18/index.php?id=search)) and the conversion from SPARQL.
