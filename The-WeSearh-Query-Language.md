@@ -7,7 +7,7 @@ PredExpr    := Predication
                | "(" Space? PredExpr Space? ")"
                | "!" Space? PredExpr
 Predication := "^"? (Var ":")? PredMod? PredPat ("[" Space? ArgList? Space? "]")?
-               | (Var ":")? "[" Space? ArgList? Space? "]"
+               | "^"? (Var ":")? "[" Space? ArgList? Space? "]"
 ArgList     := Argument | Argument Space? "," Space? ArgList
 Argument    := RolePat (Space Var)?
 HList       := Heq | Heq Space? "," Space? Hlist
