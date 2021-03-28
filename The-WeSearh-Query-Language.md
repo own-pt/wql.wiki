@@ -10,7 +10,7 @@ Predication := "^"? (Var ":")? PredMod? PredPat ("[" Space? ArgList? Space? "]")
                | "^"? (Var ":")? "[" Space? ArgList? Space? "]"
 ArgList     := Argument | Argument Space? "," Space? ArgList
 Argument    := RolePat (Space Var)?
-HList       := Heq | Heq Space? "," Space? Hlist
+HList       := Heq | Heq Space? "," Space? HList
 Heq         := Var Space? HconsOp Space? Var
 HconsOp     := "=q" 
 PredPat     := "_"? [^\s_?\[\]{}|!&_()\^]+ ("_" [nvajrscpqxud])? ("_" [^\s_?\[\]{}|!&_()\^]+)? (_rel)?
