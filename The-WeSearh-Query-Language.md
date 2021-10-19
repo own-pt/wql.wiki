@@ -12,7 +12,7 @@ PredPat     := Predicate | LemmaPat | POSPat | SensePat
 Predicate   := "_"? Lemma ("_" POS)? ("_" Sense)? "_rel"?
 LemmaPat    := "+" Lemma
 POSPat      := "/" POS
-SensePat    := "?" Sense
+SensePat    := "=" Sense
 Lemma       := [^\s_\[\](){}!]+
 POS         := [nvajrscpqxud]
 Sense       := [^\s_\[\](){}!]+
